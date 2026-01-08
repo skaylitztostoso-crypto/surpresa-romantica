@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Surpresa 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+      width: 90%;
+    }
+    h1 { color: #ff69b4; }
+    input {
+      padding: 10px;
+      width: 80%;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+    }
+    .error { color: red; margin-top: 10px; }
+    .love { display: none; }
+    .chicks { font-size: 40px; }
+  </style>
+</head>
+<body>
+
+<div class="container" id="login">
+  <h1>💖 Surpresa 💖</h1>
+  <p>Para desbloquear fale qual apelido o seu namorado mais gosta que você o chame</p>
+  <input type="password" id="senha" placeholder="Digite aqui">
+  <br>
+  <button onclick="verificar()">Desbloquear</button>
+  <div class="error" id="erro"></div>
+</div>
+
+<div class="container love" id="surpresa">
+  <h1>Eu te amo, pinta 💕</h1>
+  <div class="chicks">🐥 🐥 🐥 🐥 🐥</div>
+</div>
+
+<script>
+function verificar() {
+  const senha = document.getElementById("senha").value.toLowerCase();
+  if (senha === "pintinho") {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("surpresa").style.display = "block";
+  } else {
+    document.getElementById("erro").innerText = "❌ Acesso negado";
+  }
+}
+</script>
+
+</body>
+</html>
